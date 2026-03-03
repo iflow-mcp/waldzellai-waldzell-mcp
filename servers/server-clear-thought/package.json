@@ -1,5 +1,5 @@
 {
-    "name": "@waldzellai/clear-thought",
+    "name": "@iflow-mcp/waldzellai-clear-thought",
     "version": "0.0.5",
     "description": "MCP server for systematic thinking, mental models, debugging approaches, and memory management",
     "license": "MIT",
@@ -10,7 +10,7 @@
     },
     "type": "module",
     "bin": {
-        "mcp-server-clear-thought": "dist/index.js"
+        "iflow-mcp_waldzellai-clear-thought": "dist/dev.js"
     },
     "files": [
         "dist",
